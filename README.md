@@ -1,6 +1,6 @@
 # Hey, I'm David 👋
 
-### Software Engineering Student | UI/UX Designer | Aspiring Full-Stack Developer
+### Software Engineer | UI/UX Designer | Aspiring Full-Stack Developer
 
 I'm passionate about technology, software development, and creating digital experiences that are both functional and visually appealing.
 
