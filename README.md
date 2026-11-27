@@ -1,63 +1,60 @@
-# Hey, I'm David 👋
+# David Imonieroh
 
-### Software Engineer | UI/UX Designer | Aspiring Full-Stack Developer
+**Software Engineer | Frontend Developer | UI/UX Designer**
 
-I'm passionate about technology, software development, and creating digital experiences that are both functional and visually appealing.
+I'm interested in building reliable, user-focused software and creating intuitive digital experiences.
 
-I enjoy exploring new technologies, solving problems, designing interfaces, and turning ideas into real-world projects.
+My interests span software development, frontend engineering, backend systems, and UI/UX design. I enjoy understanding how things work, solving technical problems, and translating ideas into practical solutions.
 
----
+I'm focused on developing strong engineering fundamentals through consistent learning, hands-on projects, and experimentation.
 
-### 🚀 About Me
+## Technical Interests
 
-- 🎓 Software Engineering student at Lead City University.
-- 🎨 Interested in UI/UX design and creating intuitive user experiences.
-- 💻 Exploring web development and software engineering.
-- 🌱 Currently learning JavaScript and strengthening my programming fundamentals.
-- 🎯 Working towards becoming a skilled Full-Stack Software Engineer.
-- ⚡ I believe in learning by building and improving through experience.
+- **Software Development:** Application development, programming fundamentals, and problem-solving.
+- **Frontend Development:** Building responsive and accessible web interfaces.
+- **Backend Development:** Exploring server-side development, APIs, and databases.
+- **UI/UX Design:** Interface design, usability, and user-centered experiences.
 
----
-
-### 🛠️ Technologies & Tools
+## Technologies & Tools
 
 **Languages**
-- HTML
-- CSS
 - JavaScript
+- HTML5
+- CSS3
 - Java
 - C++
 
-**Design & Development Tools**
-- Figma
-- Visual Studio Code
+**Tools**
 - Git & GitHub
-- Flutter
+- Visual Studio Code
+- Figma
+
+## What I'm Currently Working On
+
+- Strengthening my JavaScript and programming fundamentals.
+- Developing practical web development projects.
+- Learning software engineering principles and best practices.
+- Improving my understanding of application architecture and development workflows.
+
+## Projects
+
+I use personal and academic projects to apply concepts, experiment with technologies, and develop practical engineering skills.
+
+Explore my repositories to see my work, implementation decisions, and progress.
+
+## Professional Interests
+
+- Software Engineering
+- Frontend Development
+- Backend Development
+- UI/UX Design
+- Collaborative Software Projects
+
+## Connect With Me
+
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/imonieroh-david-301146383/)
+- **GitHub:** [Explore my repositories](https://github.com/YOUR-GITHUB-USERNAME)
 
 ---
 
-### 📌 Featured Projects
-
-I'm continuously working on projects to improve my skills and build practical experience.
-
-- **Web Development:** Websites and interactive web experiences.
-- **UI/UX Design:** User interfaces and digital product concepts.
-- **Software Engineering:** Applications and projects focused on solving real-world problems.
-
----
-
-### 📈 Current Goals
-
-- Strengthen my JavaScript fundamentals.
-- Become proficient in frontend development.
-- Learn backend development and databases.
-- Build and deploy meaningful projects.
-- Develop strong problem-solving and software engineering skills.
-
----
-
-### 🤝 Let's Connect
-
-I'm always open to learning, collaborating, sharing ideas, and connecting with other developers and designers.
-
-**Let's build something meaningful!** 🚀
+*Learning continuously. Building deliberately. Improving through practice.*
