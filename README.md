@@ -1,4 +1,4 @@
-# David Imonieroh
+# Imonieroh David
 
 **Software Engineer | Frontend Developer | UI/UX Designer**
 
